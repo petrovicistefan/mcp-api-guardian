@@ -1762,5 +1762,54 @@
         "publishedAt": "2026-10-19T11:10:09Z"
       }
     }
+  },
+  {
+    "date": "2026-11-23",
+    "npm": {
+      "downloads24h": 3,
+      "downloads7d": 295,
+      "version": "0.1.3",
+      "publishedAt": "2026-11-17T22:40:12.082Z"
+    },
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "contributors": 2,
+      "contributorsMayBeTruncated": false,
+      "recentCommits": [
+        {
+          "sha": "0b80df4d8fdbbe4e5a8e5383dac92e2c899a3496",
+          "date": "2026-11-17T23:33:46Z",
+          "message": "docs: strengthen discovery SEO (package metadata, README intro, registry description)"
+        },
+        {
+          "sha": "3e6948a0f7267197e57f768b973d66625cb9bd2a",
+          "date": "2026-11-17T22:34:51Z",
+          "message": "Merge pull request #6 from petrovicistefan/fix/release-npm-ci"
+        },
+        {
+          "sha": "b45dcdd2c6c58656af60219ffc96a80869b90d21",
+          "date": "2026-11-17T22:34:43Z",
+          "message": "fix(ci): install deps in Release before prepublishOnly"
+        },
+        {
+          "sha": "bd102e7fd1603489912f52b6b0da3d52bfda8a26",
+          "date": "2026-11-17T22:20:32Z",
+          "message": "Merge pull request #5 from petrovicistefan/release/0.1.3"
+        },
+        {
+          "sha": "1ec6c0f9b527625558938a2941f102fe7cf51abc",
+          "date": "2026-11-17T22:20:25Z",
+          "message": "release: 0.1.3 version source of truth and check:rules"
+        }
+      ],
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "publishedAt": "2026-11-17T22:40:26Z"
+      }
+    }
   }
 ]
